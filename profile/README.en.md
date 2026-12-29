@@ -38,14 +38,9 @@
 <td width="33%" valign="top"><a href="https://github.com/AlkaidLab/moonlight-harmony"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/hm-hero.en.webp" width="100%" alt="Moonlight for HarmonyOS"><br><b>Moonlight for HarmonyOS</b></a><br><sub>月光薇薇 · HarmonyOS 5 or later</sub><br><sub><img src="https://img.shields.io/github/stars/AlkaidLab/moonlight-harmony?style=flat&amp;label=Star" alt="Star"></sub></td>
 </tr>
 <tr>
-<td valign="top"><b>One streaming client for professional work and immersive gaming.</b></td>
-<td valign="top"><b>We built the most powerful Moonlight client for Mac.</b></td>
-<td valign="top"><b>Based on Moonlight V+ and built for HarmonyOS devices.</b></td>
-</tr>
-<tr>
-<td valign="top">Connect across networks with EasyTier, set up virtual displays, and keep the host screen private. Share a clipboard, map folders, and use local USB devices and microphones remotely. Enjoy HDR, adaptive bitrate, and high-definition DualSense haptics.</td>
-<td valign="top">MetalFX upscaling, dynamic HDR, Dolby audio passthrough, and advanced DualSense haptics make the most of your Mac. Several community forks build on its core technology to take streaming on macOS further.</td>
-<td valign="top">Supports HDR Vivid and HLG, free arrangement of virtual displays, and host commands while streaming. Distributed primarily through <a href="https://appgallery.huawei.com/app/detail?id=com.alkaidlab.sdream">Huawei AppGallery</a>, with over <b>170,000</b> downloads there.</td>
+<td valign="top"><b>One streaming client for professional work and immersive gaming.</b><br><br>Connect across networks with EasyTier, set up virtual displays, and keep the host screen private. Share a clipboard, map folders, and use local USB devices and microphones remotely. Enjoy HDR, adaptive bitrate, and high-definition DualSense haptics.</td>
+<td valign="top"><b>We built the most powerful Moonlight client for Mac.</b><br><br>MetalFX upscaling, dynamic HDR, Dolby audio passthrough, and advanced DualSense haptics make the most of your Mac. Several community forks build on its core technology to take streaming on macOS further.</td>
+<td valign="top"><b>Based on Moonlight V+ and built for HarmonyOS devices.</b><br><br>Supports HDR Vivid and HLG, free arrangement of virtual displays, and host commands while streaming. Distributed primarily through <a href="https://appgallery.huawei.com/app/detail?id=com.alkaidlab.sdream">Huawei AppGallery</a>, with over <b>170,000</b> downloads there.</td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/qiin2333/moonlight-qt/releases/latest">Download</a></td>

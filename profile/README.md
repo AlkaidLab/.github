@@ -38,14 +38,9 @@
 <td width="33%" valign="top"><a href="https://github.com/AlkaidLab/moonlight-harmony"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/hm-hero.webp" width="100%" alt="月光薇薇"><br><b>月光薇薇</b></a><br><sub>HarmonyOS 5 及以上</sub><br><sub><img src="https://img.shields.io/github/stars/AlkaidLab/moonlight-harmony?style=flat&amp;label=Star" alt="Star"></sub></td>
 </tr>
 <tr>
-<td valign="top"><b>兼顾专业办公与沉浸式游戏的全能串流客户端。</b></td>
-<td valign="top"><b>我们打造了 Mac 上最强大的 Moonlight。</b></td>
-<td valign="top"><b>原生纯血鸿蒙，遥遥领先于其他 Moonlight，华为应用市场百万安装量以下最好用的串流软件</b></td>
-</tr>
-<tr>
-<td valign="top">支持 EasyTier 异地直连、虚拟显示器、隐私屏、HDR 与自适应码率。集成双向剪贴板、文件夹映射、USB 外设共享、远程麦克风及 DualSense 高清触觉反馈，让远程电脑如同近在身边。</td>
-<td valign="top">从 MetalFX 超分、动态 HDR 到杜比音频直通与 DualSense 高级触觉反馈，充分释放 Mac 的硬件潜力。其核心技术已被多个社区衍生版本沿用，持续推动 macOS 串流生态的发展。</td>
-<td valign="top">源自 Moonlight V+，专为鸿蒙设备打造。支持 HDR Vivid 和 HLG，可自由排列虚拟显示器，并在串流时执行主机指令。主要通过<a href="https://appgallery.huawei.com/app/detail?id=com.alkaidlab.sdream">华为应用市场</a>分发，累计下载超过 <b>17 万</b> 次。</td>
+<td valign="top"><b>兼顾专业办公与沉浸式游戏的全能串流客户端。</b><br><br>支持 EasyTier 异地直连、虚拟显示器、隐私屏、HDR 与自适应码率。集成双向剪贴板、文件夹映射、USB 外设共享、远程麦克风及 DualSense 高清触觉反馈，让远程电脑如同近在身边。</td>
+<td valign="top"><b>我们打造了 Mac 上最强大的 Moonlight。</b><br><br>从 MetalFX 超分、动态 HDR 到杜比音频直通与 DualSense 高级触觉反馈，充分释放 Mac 的硬件潜力。其核心技术已被多个社区衍生版本沿用，持续推动 macOS 串流生态的发展。</td>
+<td valign="top"><b>原生纯血鸿蒙，遥遥领先于其他 Moonlight，华为应用市场百万安装量以下最好用的串流软件</b><br>源自 Moonlight V+，专为鸿蒙设备打造。支持 HDR Vivid 和 HLG，可自由排列虚拟显示器，并在串流时执行主机指令。主要通过<a href="https://appgallery.huawei.com/app/detail?id=com.alkaidlab.sdream">华为应用市场</a>分发，累计下载超过 <b>17 万</b> 次。</td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/qiin2333/moonlight-qt/releases/latest">下载</a></td>
