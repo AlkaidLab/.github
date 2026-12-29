@@ -1,4 +1,8 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.png" width="100%" alt="AlkaidLab：你的电脑，随处可用。Your PC, wherever you are."></picture></p>
+<p>远程串流这件事，平时用着挺好，认真用起来，总觉得还差一点。</p>
+<p>差一点画质，差一点响应，差一点手感。有时候，甚至只是差一个顺手的按钮。</p>
+<p>为了这一个个「差一点」，我们钻研音视频编解码、网络传输、图形渲染、虚拟设备驱动与人机交互。一路走来，解决的问题越来越多，最初的想法却始终很简单。</p>
+<p><strong>让远程使用一台电脑，和坐在它面前一样自然。</strong></p>
 <table><tr>
 <td width="50%" valign="top"><p><b>AlkaidLab（瑶光流梦）</b>是一支专注于高性能音视频串流与实时交互技术的研发团队。我们研发串流服务端、跨平台客户端和虚拟设备驱动，打磨从音视频编解码、网络传输到图形渲染的每个环节。</p><p><b>基地串流</b>让你可以在手机、平板电脑、电视或另一台电脑上，远程使用自己的 Windows 电脑。无论是游戏、创作还是办公，HDR 画面、环绕声和手柄触感都能一同呈现。</p><p><a href="#user-content-foundation-sunshine"><b>继续阅读中文介绍 ↓</b></a></p></td>
 <td width="50%" valign="top"><p><b>AlkaidLab</b> is a team focused on high-performance audio and video streaming and real-time interaction. We develop streaming host software, cross-platform clients, and virtual device drivers. Our engineers optimize each step from encoding and transmission to decoding and rendering.</p><p><b>Foundation Streaming</b> lets you use your Windows PC from your phone, tablet, TV, or another computer. Play, create, and work remotely with HDR video, surround sound, and controller haptics.</p><p><a href="https://github.com/AlkaidLab/.github/blob/main/profile/README.en.md"><b>Read this page in English →</b></a></p></td>
