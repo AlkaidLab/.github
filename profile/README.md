@@ -1,10 +1,11 @@
-<p align="right"><b>简体中文</b> | <a href="https://github.com/AlkaidLab/.github/blob/main/profile/README.en.md"><b>English</b></a></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.png" width="100%" alt="AlkaidLab：你的电脑，随处可用。Your PC, wherever you are."></picture></p>
+<table><tr>
+<td width="50%" valign="top"><p><b>AlkaidLab（瑶光流梦）</b>是一支专注于高性能音视频串流与实时交互技术的研发团队。</p><p><b>基地串流</b>让你可以在手机、平板电脑、电视或另一台电脑上，远程使用自己的 Windows 电脑。无论是游戏、创作还是办公，HDR 画面、环绕声和手柄触感都能一同呈现。</p><p><a href="#foundation-sunshine"><b>继续阅读中文介绍 ↓</b></a></p></td>
+<td width="50%" valign="top"><p><b>AlkaidLab</b> is a team focused on high-performance audio and video streaming and real-time interaction.</p><p><b>Foundation Sunshine</b> and our Moonlight clients let you use your Windows PC from your phone, tablet, TV, or another computer. Play, create, and work remotely with HDR video, surround sound, and controller haptics.</p><p><a href="https://github.com/AlkaidLab/.github/blob/main/profile/README.en.md"><b>Read this page in English →</b></a></p></td>
+</tr></table>
 <p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.svg" height="52" alt="下载被控端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#控制端moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.svg" height="52" alt="下载控制端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#快速开始"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.svg" height="52" alt="快速开始"></a></p>
 <p align="center"><a href="https://www.alkaidlab.com/">官网</a> · <a href="https://www.alkaidlab.cn/">国内官网</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ 交流群</a> · <a href="https://space.bilibili.com/3747591091129910">B 站</a></p>
-<p><b>基地串流</b>让你可以在手机、平板电脑、电视或另一台电脑上，远程使用自己的 Windows 电脑。无论是游戏、创作还是办公，HDR 画面、环绕声和手柄触感都能一同呈现。</p>
-<p>各项目累计获得超过 <b>1.7 万</b>个 Star，下载量超过 <b>140 万</b>次。</p>
-<p>Use your Windows PC from your phone, tablet, TV, or another computer. <a href="https://github.com/AlkaidLab/.github/blob/main/profile/README.en.md"><b>Read this page in English →</b></a></p>
+<p align="center">各项目累计获得超过 <b>1.7 万</b>个 Star，下载量超过 <b>140 万</b>次。</p>
 <h2>Foundation Sunshine</h2>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-dark.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-light.webp" align="right" width="430" alt="Foundation Sunshine"></picture>
 <p><b>适用于 Windows 电脑的被控端</b><br><img src="https://img.shields.io/github/stars/AlkaidLab/foundation-sunshine?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/AlkaidLab/foundation-sunshine/total?label=%E4%B8%8B%E8%BD%BD" alt="下载"></p>
