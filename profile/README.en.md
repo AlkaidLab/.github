@@ -1,0 +1,50 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.en.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.en.png" width="100%" alt="AlkaidLab: Your PC, wherever you are"></picture></p>
+<p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.en.svg" height="52" alt="Download the host"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#clients-moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.en.svg" height="52" alt="Download a client"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#quick-start"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.en.svg" height="52" alt="Quick start"></a></p>
+<p align="center"><a href="https://www.alkaidlab.com/">Website</a> · <a href="https://www.alkaidlab.cn/">Website (China)</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ community (Chinese)</a> · <a href="https://space.bilibili.com/3747591091129910">Bilibili</a> · <a href="https://github.com/AlkaidLab">简体中文</a></p>
+<p>Use your Windows PC from your phone, tablet, TV, or another computer. Play, create, and work remotely with HDR video, surround sound, and controller haptics.</p>
+<p>Together, our projects have earned more than <b>17,000</b> stars and <b>1.44 million</b> downloads.</p>
+<h2>Foundation Sunshine</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-dark.en.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-light.en.webp" align="right" width="430" alt="Foundation Sunshine"></picture>
+<p><b>The host for your Windows PC</b><br><img src="https://img.shields.io/github/stars/AlkaidLab/foundation-sunshine?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/AlkaidLab/foundation-sunshine/total?label=downloads" alt="downloads"></p>
+<ul>
+<li><b>Full-format HDR.</b> Supports HDR10+, HDR Vivid, and Dolby Vision, and can turn SDR games into HDR.</li>
+<li><b>Native DualSense.</b> Adaptive triggers, haptics, motion, touchpad, and lighting all work.</li>
+<li><b>HDR virtual displays.</b> No monitor required. Turn off your physical screens while streaming and have them restored afterward.</li>
+<li><b>Two-way audio.</b> Up to 7.1.4 surround sound, with your microphone sent back to the PC.</li>
+<li><b>Adapts to your network.</b> Bitrate and error correction adjust automatically to reduce stutter and interruptions.</li>
+</ul>
+<p>Foundation Sunshine is free and open source. If you paid for it, ask the seller for a refund.</p>
+<p><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest">Download</a> · <a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md">Project page</a></p>
+<br clear="both">
+<h2>Moonlight V+</h2>
+<img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/vplus-hero.en.webp" align="right" width="430" alt="Moonlight V+">
+<p><b>The client for Android phones, tablets, TVs, and Quest</b><br><img src="https://img.shields.io/github/stars/qiin2333/moonlight-vplus?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/qiin2333/moonlight-vplus/total?label=downloads" alt="downloads"></p>
+<ul>
+<li><b>Crown on-screen controls.</b> Move, resize, and combine buttons, with radial menus, turbo fire, and motion aiming. Save a layout for each game.</li>
+<li><b>High refresh rate.</b> Supports 144Hz and 165Hz at up to 800 Mbps, with HDR calibrated for your device.</li>
+<li><b>Audio haptics.</b> Your phone and controller vibrate along with game sound or music.</li>
+<li><b>External display.</b> Connect your phone or tablet to a monitor to stream on a larger screen.</li>
+<li><b>In-stream menu.</b> Adjust bitrate and controls and run shortcuts without disconnecting.</li>
+</ul>
+<p><a href="https://github.com/qiin2333/moonlight-vplus/releases/latest">Download</a> · <a href="https://github.com/qiin2333/moonlight-vplus/blob/HEAD/README_EN.md">Project page</a> · <a href="https://github.com/qiin2333/moonlight-vplus/blob/HEAD/docs/VPLUS_FEATURES_EN.md">Feature guide</a></p>
+<br clear="both">
+<h2>More platforms</h2>
+<table><tr>
+<td width="33%" valign="top"><a href="https://github.com/qiin2333/moonlight-qt/blob/HEAD/README.en.md"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/qt-hero.webp" width="100%" alt="Moonlight V+ for PC"><br><b>Moonlight V+ for PC</b></a><br><sub>Windows · macOS · Linux · Steam Link</sub><br><sub><img src="https://img.shields.io/github/stars/qiin2333/moonlight-qt?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/qiin2333/moonlight-qt/total?label=downloads" alt="downloads"></sub><br><br>Share a clipboard with the host and open its folders directly. Switch full screen, mouse mode, and microphone from a floating menu, and arrange performance stats your way.<br><br><a href="https://github.com/qiin2333/moonlight-qt/releases/latest">Download</a></td>
+<td width="33%" valign="top"><a href="https://github.com/skyhua0224/moonlight-macos-enhanced/blob/HEAD/README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/enh-hero-dark.en.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/enh-hero-light.en.webp" width="100%" alt="Moonlight macOS Enhanced"></picture><br><b>Moonlight macOS Enhanced</b></a><br><sub>macOS 12 or later · Apple silicon and Intel</sub><br><sub><img src="https://img.shields.io/github/stars/skyhua0224/moonlight-macos-enhanced?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/skyhua0224/moonlight-macos-enhanced/total?label=downloads" alt="downloads"></sub><br><br>A native client built for the Mac. Use the whole app with a controller, type with macOS input methods, and enjoy trackpad support, lossless PCM, and Dolby passthrough.<br><br><a href="https://github.com/skyhua0224/moonlight-macos-enhanced/releases/latest">Download</a></td>
+<td width="33%" valign="top"><a href="https://github.com/AlkaidLab/moonlight-harmony"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/hm-hero.en.webp" width="100%" alt="Moonlight for HarmonyOS"><br><b>Moonlight for HarmonyOS</b></a><br><sub>月光薇薇 · HarmonyOS 5 or later</sub><br><sub><img src="https://img.shields.io/github/stars/AlkaidLab/moonlight-harmony?style=flat&amp;label=Star" alt="Star"></sub><br><br>Based on Moonlight V+ and built for HarmonyOS devices. Supports HDR Vivid and HLG, free arrangement of virtual displays, and host commands while streaming.<br><br><a href="https://github.com/AlkaidLab/moonlight-harmony#下载安装">Download</a></td>
+</tr></table>
+<p><br>On iPhone, iPad, and Apple TV, we recommend our partner client <a href="https://github.com/The-Fried-Fish/VoidLink-previously-moonlight-zwm">VoidLink</a>. iPad can also stream over USB.</p>
+<h2>The next star</h2>
+<p><b>Alkaid is shining. The next one is on its way.</b></p>
+<p>A new interface, native DualSense, and a new setup and feedback experience are the first step in a series of major updates. More to come.</p>
+<h2>Core developers</h2>
+<table><tr><td align="center" width="120"><a href="https://github.com/qiin2333"><img src="https://github.com/qiin2333.png?size=120" width="64" alt=""><br>qiin2333</a></td><td align="center" width="120"><a href="https://github.com/Yundi339"><img src="https://github.com/Yundi339.png?size=120" width="64" alt=""><br>Yundi339</a></td><td align="center" width="120"><a href="https://github.com/skyhua0224"><img src="https://github.com/skyhua0224.png?size=120" width="64" alt=""><br>skyhua0224</a></td><td align="center" width="120"><a href="https://github.com/ShadowLemoon"><img src="https://github.com/ShadowLemoon.png?size=120" width="64" alt=""><br>ShadowLemoon</a></td></tr></table>
+<p>Thank you to every <a href="https://github.com/AlkaidLab/foundation-sunshine/graphs/contributors">contributor</a>. To get involved, visit the Issues page of each project.</p>
+<h2>Sponsor</h2>
+<p>Sponsorship is entirely voluntary and does not affect any feature of the projects above.</p>
+<p>Afdian: <a href="https://www.ifdian.net/a/qiin2333">qiin2333</a> · <a href="https://www.ifdian.net/a/Yundi339">Yundi339</a> · <a href="https://www.ifdian.net/a/skyhua">skyhua0224</a>　　GitHub Sponsors: <a href="https://github.com/sponsors/qiin2333">qiin2333</a></p>
+<h2>Business</h2>
+<p>For device integration, joint development, and enterprise use, contact <a href="mailto:alkaidlab@sky-hua.xyz">alkaidlab@sky-hua.xyz</a>.</p>
+<hr>
+<p><sub>Foundation Sunshine is based on <a href="https://github.com/LizardByte/Sunshine">Sunshine</a>, and the Moonlight clients are based on <a href="https://github.com/moonlight-stream">Moonlight</a>. Thank you to all upstream authors.</sub></p>

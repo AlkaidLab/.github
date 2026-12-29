@@ -1,0 +1,50 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.png" width="100%" alt="AlkaidLab：你的电脑，随处可用"></picture></p>
+<p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.svg" height="52" alt="下载被控端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#控制端moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.svg" height="52" alt="下载控制端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#快速开始"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.svg" height="52" alt="快速开始"></a></p>
+<p align="center"><a href="https://www.alkaidlab.com/">官网</a> · <a href="https://www.alkaidlab.cn/">国内官网</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ 交流群</a> · <a href="https://space.bilibili.com/3747591091129910">B 站</a> · <a href="https://github.com/AlkaidLab/.github/blob/main/profile/README.en.md">English</a></p>
+<p><b>基地串流</b>让你可以在手机、平板电脑、电视或另一台电脑上，远程使用自己的 Windows 电脑。无论是游戏、创作还是办公，HDR 画面、环绕声和手柄触感都能一同呈现。</p>
+<p>各项目累计获得超过 <b>1.7 万</b>个 Star，下载量超过 <b>144 万</b>次。</p>
+<h2>Foundation Sunshine</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-dark.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-light.webp" align="right" width="430" alt="Foundation Sunshine"></picture>
+<p><b>适用于 Windows 电脑的被控端</b><br><img src="https://img.shields.io/github/stars/AlkaidLab/foundation-sunshine?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/AlkaidLab/foundation-sunshine/total?label=下载" alt="下载"></p>
+<ul>
+<li><b>全格式 HDR。</b>支持 HDR10+、HDR Vivid 和杜比视界，并可将 SDR 游戏转换为 HDR。</li>
+<li><b>原生 DualSense。</b>支持自适应扳机、触觉反馈、陀螺仪、触控板和灯光效果。</li>
+<li><b>HDR 虚拟显示器。</b>无需连接实体显示器。串流时可关闭实体屏幕，并在结束后自动恢复。</li>
+<li><b>双向音频。</b>支持最高 7.1.4 声道环绕声，并可将麦克风声音传回电脑。</li>
+<li><b>网络自适应。</b>根据网络状况自动调整码率和纠错，减少卡顿和中断。</li>
+</ul>
+<p>Foundation Sunshine 免费开源。如果你曾为此付费，请联系卖家退款。</p>
+<p><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest">下载</a> · <a href="https://github.com/AlkaidLab/foundation-sunshine">项目主页</a></p>
+<br clear="both">
+<h2>Moonlight V+</h2>
+<img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/vplus-hero.webp" align="right" width="430" alt="Moonlight V+">
+<p><b>适用于 Android 手机、平板电脑、电视和 Quest 的控制端</b><br><img src="https://img.shields.io/github/stars/qiin2333/moonlight-vplus?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/qiin2333/moonlight-vplus/total?label=下载" alt="下载"></p>
+<ul>
+<li><b>王冠自定义按键。</b>自由移动、缩放和组合按键，支持轮盘、连发和体感瞄准，并可为不同游戏分别保存布局。</li>
+<li><b>高刷新率。</b>支持 144Hz 和 165Hz 刷新率，码率最高 800 Mbps，并根据设备自动校准 HDR。</li>
+<li><b>音频触感。</b>手机和手柄可随游戏声音或音乐振动。</li>
+<li><b>外接显示器。</b>将手机或平板电脑连接到显示器，在更大的屏幕上显示串流画面。</li>
+<li><b>串流菜单。</b>调整码率和按键、使用快捷指令，无需断开连接。</li>
+</ul>
+<p><a href="https://github.com/qiin2333/moonlight-vplus/releases/latest">下载</a> · <a href="https://github.com/qiin2333/moonlight-vplus">项目主页</a> · <a href="https://github.com/qiin2333/moonlight-vplus/blob/HEAD/docs/VPLUS_FEATURES.md">特色功能指引</a></p>
+<br clear="both">
+<h2>更多平台</h2>
+<table><tr>
+<td width="33%" valign="top"><a href="https://github.com/qiin2333/moonlight-qt"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/qt-hero.webp" width="100%" alt="Moonlight V+ for PC"><br><b>Moonlight V+ for PC</b></a><br><sub>Windows · macOS · Linux · Steam Link</sub><br><sub><img src="https://img.shields.io/github/stars/qiin2333/moonlight-qt?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/qiin2333/moonlight-qt/total?label=下载" alt="下载"></sub><br><br>与主机共享剪贴板，并直接访问主机文件夹。通过悬浮菜单切换全屏、鼠标模式和麦克风，还可自定义性能信息的排列。<br><br><a href="https://github.com/qiin2333/moonlight-qt/releases/latest">下载</a></td>
+<td width="33%" valign="top"><a href="https://github.com/skyhua0224/moonlight-macos-enhanced"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/enh-hero-dark.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/enh-hero-light.webp" width="100%" alt="Moonlight macOS Enhanced"></picture><br><b>Moonlight macOS Enhanced</b></a><br><sub>macOS 12 及以上 · Apple 芯片与 Intel</sub><br><sub><img src="https://img.shields.io/github/stars/skyhua0224/moonlight-macos-enhanced?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/skyhua0224/moonlight-macos-enhanced/total?label=下载" alt="下载"></sub><br><br>专为 Mac 打造的原生客户端。支持使用手柄操作整个应用，支持触控板和 macOS 输入法，并提供无损 PCM 和杜比直通。<br><br><a href="https://github.com/skyhua0224/moonlight-macos-enhanced/releases/latest">下载</a></td>
+<td width="33%" valign="top"><a href="https://github.com/AlkaidLab/moonlight-harmony"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/hm-hero.webp" width="100%" alt="月光薇薇"><br><b>月光薇薇</b></a><br><sub>HarmonyOS 5 及以上</sub><br><sub><img src="https://img.shields.io/github/stars/AlkaidLab/moonlight-harmony?style=flat&amp;label=Star" alt="Star"></sub><br><br>源自 Moonlight V+，专为鸿蒙设备打造。支持 HDR Vivid 和 HLG，可自由排列虚拟显示器，并在串流时执行主机指令。<br><br><a href="https://github.com/AlkaidLab/moonlight-harmony#下载安装">下载</a></td>
+</tr></table>
+<p><br>在 iPhone、iPad 和 Apple TV 上，推荐使用合作客户端 <a href="https://github.com/The-Fried-Fish/VoidLink-previously-moonlight-zwm">VoidLink</a>。iPad 还支持通过 USB 连接进行串流。</p>
+<h2>下一颗星</h2>
+<p><b>瑶光已亮。下一颗，正在路上。</b></p>
+<p>全新界面、原生 DualSense，以及全新的安装与反馈体验，是基地串流一系列重大更新的第一步。接下来还会有更多，敬请期待。</p>
+<h2>核心开发</h2>
+<table><tr><td align="center" width="120"><a href="https://github.com/qiin2333"><img src="https://github.com/qiin2333.png?size=120" width="64" alt=""><br>qiin2333</a></td><td align="center" width="120"><a href="https://github.com/Yundi339"><img src="https://github.com/Yundi339.png?size=120" width="64" alt=""><br>Yundi339</a></td><td align="center" width="120"><a href="https://github.com/skyhua0224"><img src="https://github.com/skyhua0224.png?size=120" width="64" alt=""><br>skyhua0224</a></td><td align="center" width="120"><a href="https://github.com/ShadowLemoon"><img src="https://github.com/ShadowLemoon.png?size=120" width="64" alt=""><br>ShadowLemoon</a></td></tr></table>
+<p>感谢每一位<a href="https://github.com/AlkaidLab/foundation-sunshine/graphs/contributors">贡献者</a>。如需参与开发，请前往各项目的 Issues。</p>
+<h2>赞助</h2>
+<p>赞助完全自愿，不影响以上项目任何功能的使用。</p>
+<p>爱发电：<a href="https://www.ifdian.net/a/qiin2333">qiin2333</a> · <a href="https://www.ifdian.net/a/Yundi339">Yundi339</a> · <a href="https://www.ifdian.net/a/skyhua">skyhua0224</a>　　GitHub Sponsors：<a href="https://github.com/sponsors/qiin2333">qiin2333</a></p>
+<h2>商务合作</h2>
+<p>有关设备适配、联合研发和企业应用，请联系 <a href="mailto:alkaidlab@sky-hua.xyz">alkaidlab@sky-hua.xyz</a>。</p>
+<hr>
+<p><sub>Foundation Sunshine 基于 <a href="https://github.com/LizardByte/Sunshine">Sunshine</a>，Moonlight 系列基于 <a href="https://github.com/moonlight-stream">Moonlight</a>。感谢上游项目的所有作者。</sub></p>
