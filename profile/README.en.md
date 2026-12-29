@@ -1,10 +1,10 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.en.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.en.png" width="100%" alt="AlkaidLab: Your PC, wherever you are"></picture></p>
 <table><tr>
-<td width="50%" valign="top"><p><b>AlkaidLab</b> is a team focused on high-performance audio and video streaming and real-time interaction.</p><p><b>Foundation Streaming</b> lets you use your Windows PC from your phone, tablet, TV, or another computer. Play, create, and work remotely with HDR video, surround sound, and controller haptics.</p><p><a href="#foundation-sunshine"><b>Continue in English ↓</b></a></p></td>
-<td width="50%" valign="top"><p><b>AlkaidLab（瑶光流梦）</b>是一支专注于高性能音视频串流与实时交互技术的研发团队。</p><p><b>基地串流</b>让你可以在手机、平板电脑、电视或另一台电脑上，远程使用自己的 Windows 电脑。无论是游戏、创作还是办公，HDR 画面、环绕声和手柄触感都能一同呈现。</p><p><a href="https://github.com/AlkaidLab"><b>阅读中文页面 →</b></a></p></td>
+<td width="50%" valign="top"><p><b>AlkaidLab</b> is a team focused on high-performance audio and video streaming and real-time interaction. We develop streaming host software, cross-platform clients, and virtual device drivers. Our engineers optimize each step from encoding and transmission to decoding and rendering.</p><p><b>Foundation Streaming</b> lets you use your Windows PC from your phone, tablet, TV, or another computer. Play, create, and work remotely with HDR video, surround sound, and controller haptics.</p><p><a href="#foundation-sunshine"><b>Continue in English ↓</b></a></p></td>
+<td width="50%" valign="top"><p><b>AlkaidLab（瑶光流梦）</b>是一支专注于高性能音视频串流与实时交互技术的研发团队。我们研发串流服务端、跨平台客户端和虚拟设备驱动，打磨从音视频编解码、网络传输到图形渲染的每个环节。</p><p><b>基地串流</b>让你可以在手机、平板电脑、电视或另一台电脑上，远程使用自己的 Windows 电脑。无论是游戏、创作还是办公，HDR 画面、环绕声和手柄触感都能一同呈现。</p><p><a href="https://github.com/AlkaidLab"><b>阅读中文页面 →</b></a></p></td>
 </tr></table>
 <p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.en.svg" height="52" alt="Download the host"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#clients-moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.en.svg" height="52" alt="Download a client"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#quick-start"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.en.svg" height="52" alt="Quick start"></a></p>
-<p align="center"><a href="https://www.alkaidlab.com/">Website</a> · <a href="https://www.alkaidlab.cn/">Website (China)</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ community (Chinese)</a> · <a href="https://space.bilibili.com/3747591091129910">Bilibili</a></p>
+<p align="center"><a href="https://www.alkaidlab.com/">Website</a> · <a href="https://www.alkaidlab.cn/">Website (China)</a> · <a href="#industry-applications-and-solutions">Use cases</a> · <a href="#business-inquiries">Business inquiries</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ community (Chinese)</a> · <a href="https://space.bilibili.com/3747591091129910">Bilibili</a></p>
 <p align="center">Our projects have earned over <b>17,000</b> stars and reached over <b>1.4 million</b> downloads on GitHub.<br><sub>The download count covers only assets from releases still available on GitHub. It excludes Huawei AppGallery, CNB, and other distribution channels.</sub></p>
 <h2>Foundation Sunshine</h2>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-dark.en.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-light.en.webp" align="right" width="430" alt="Foundation Sunshine"></picture>
@@ -49,6 +49,18 @@
 </tr>
 </table>
 <p><br>On iPhone, iPad, and Apple TV, we recommend our partner client <a href="https://github.com/The-Fried-Fish/VoidLink-previously-moonlight-zwm">VoidLink</a>. iPad can also stream over USB.</p>
+<h2>Industry applications and solutions</h2>
+<p>From cloud hosts in data centers to TVs in living rooms, we’ve tested and tuned our streaming software across five environments. Our work ranges from hardware compatibility to system integration.</p>
+<table>
+<thead><tr><th align="left" width="25%">Use case</th><th align="left">In practice</th></tr></thead>
+<tbody>
+<tr><td valign="top"><b>Cloud PCs and gaming</b></td><td>Virtual displays match the client screen on headless hosts. Adaptive bitrate and packet loss protection help reduce stutter.</td></tr>
+<tr><td valign="top"><b>Remote workstations</b></td><td>4:4:4 color preserves fine detail in drawings. Designers can use local USB devices and access shared project folders remotely.</td></tr>
+<tr><td valign="top"><b>Game testing</b></td><td>Remote testers can play builds on studio PCs. We test gamepad input, gyro aiming, and haptics so teams can judge how a game feels to play.</td></tr>
+<tr><td valign="top"><b>Device support</b></td><td>We optimize decoding and rendering for phones, tablets, and handhelds, then adapt touch, gyro, and gamepad controls to each device.</td></tr>
+<tr><td valign="top"><b>Living room TVs</b></td><td>Players can browse games from the couch with a controller. We tune HDR, high refresh rates, and surround sound for TVs.</td></tr>
+</tbody>
+</table>
 <h2>The next star</h2>
 <p><b>Alkaid is shining. The next one is on its way.</b></p>
 <p>A new interface, native DualSense, and a new setup and feedback experience are the first step in a series of major updates. More to come.</p>
@@ -58,7 +70,13 @@
 <h2>Sponsor</h2>
 <p>Sponsorship is entirely voluntary and does not affect any feature of the projects above.</p>
 <p>Afdian: <a href="https://www.ifdian.net/a/qiin2333">qiin2333</a> · <a href="https://www.ifdian.net/a/Yundi339">Yundi339</a> · <a href="https://www.ifdian.net/a/skyhua">skyhua0224</a>　　GitHub Sponsors: <a href="https://github.com/sponsors/qiin2333">qiin2333</a></p>
-<h2>Business</h2>
-<p>For device integration, joint development, and enterprise use, contact <a href="mailto:alkaidlab@sky-hua.xyz">alkaidlab@sky-hua.xyz</a>.</p>
+<h2>Business inquiries</h2>
+<p>We welcome technical discussions and joint development with cloud providers, game studios, device makers, and peripheral manufacturers.</p>
+<ul>
+<li><b>Deployment</b> — Run cloud PCs, cloud gaming, or remote workstations on your infrastructure and evaluate video quality, latency, and performance under changing network conditions.</li>
+<li><b>Device integration</b> — Tune decoding, rendering, and input for handhelds, TVs, and mobile devices.</li>
+<li><b>Joint development</b> — Work with us on audio and video transport, virtual device drivers, controllers, and haptics.</li>
+</ul>
+<p>Tell us about your target devices, your use case, and the technical challenge you’re working through.<br><b>Contact</b>　<a href="mailto:alkaidlab@sky-hua.xyz">alkaidlab@sky-hua.xyz</a></p>
 <hr>
 <p><sub>Foundation Sunshine is based on <a href="https://github.com/LizardByte/Sunshine">Sunshine</a>, and the Moonlight clients are based on <a href="https://github.com/moonlight-stream">Moonlight</a>. Thank you to all upstream authors.</sub></p>
