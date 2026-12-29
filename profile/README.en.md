@@ -1,8 +1,9 @@
+<p align="right"><a href="https://github.com/AlkaidLab"><b>简体中文</b></a> | <b>English</b></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.en.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.en.png" width="100%" alt="AlkaidLab: Your PC, wherever you are"></picture></p>
 <p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.en.svg" height="52" alt="Download the host"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#clients-moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.en.svg" height="52" alt="Download a client"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#quick-start"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.en.svg" height="52" alt="Quick start"></a></p>
-<p align="center"><a href="https://www.alkaidlab.com/">Website</a> · <a href="https://www.alkaidlab.cn/">Website (China)</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ community (Chinese)</a> · <a href="https://space.bilibili.com/3747591091129910">Bilibili</a> · <a href="https://github.com/AlkaidLab">简体中文</a></p>
+<p align="center"><a href="https://www.alkaidlab.com/">Website</a> · <a href="https://www.alkaidlab.cn/">Website (China)</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ community (Chinese)</a> · <a href="https://space.bilibili.com/3747591091129910">Bilibili</a></p>
 <p>Use your Windows PC from your phone, tablet, TV, or another computer. Play, create, and work remotely with HDR video, surround sound, and controller haptics.</p>
-<p>Together, our projects have earned more than <b>17,000</b> stars and <b>1.44 million</b> downloads.</p>
+<p>Together, our projects have earned more than <b>17,000</b> stars and <b>1.4 million</b> downloads.</p>
 <h2>Foundation Sunshine</h2>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-dark.en.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-light.en.webp" align="right" width="430" alt="Foundation Sunshine"></picture>
 <p><b>The host for your Windows PC</b><br><img src="https://img.shields.io/github/stars/AlkaidLab/foundation-sunshine?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/AlkaidLab/foundation-sunshine/total?label=downloads" alt="downloads"></p>
@@ -18,7 +19,7 @@
 <br clear="both">
 <h2>Moonlight V+</h2>
 <img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/vplus-hero.en.webp" align="right" width="430" alt="Moonlight V+">
-<p><b>The client for Android phones, tablets, TVs, and Quest</b><br><img src="https://img.shields.io/github/stars/qiin2333/moonlight-vplus?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/qiin2333/moonlight-vplus/total?label=downloads" alt="downloads"></p>
+<p><b>The client for Android phones, tablets, TVs, and Quest</b><br><img src="https://img.shields.io/github/stars/qiin2333/moonlight-vplus?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/badge/downloads-464k-4c1" alt="downloads"></p>
 <ul>
 <li><b>Crown on-screen controls.</b> Move, resize, and combine buttons, with radial menus, turbo fire, and motion aiming. Save a layout for each game.</li>
 <li><b>High refresh rate.</b> Supports 144Hz and 165Hz at up to 800 Mbps, with HDR calibrated for your device.</li>
