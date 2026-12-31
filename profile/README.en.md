@@ -1,25 +1,23 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.en.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.en.png" width="100%" alt="AlkaidLab: Your PC, wherever you are"></picture></p>
+<h2>About AlkaidLab</h2>
+<p><b>AlkaidLab</b> is an open-source engineering team based in China. We specialize in real-time audio and video streaming, networking, graphics, and input. We build host software, cross-platform clients, and virtual device drivers so you can use your PC from a phone, tablet, TV, or laptop.</p>
+<p align="center"><b>3 years</b> of development · <b>5,000+</b> user issues resolved · <b>17,000+</b> GitHub stars · <b>1.4 million+</b> GitHub downloads<br><sub>The download count covers only assets from releases still available on GitHub. It excludes Huawei AppGallery, CNB, and other distribution channels.</sub></p>
+<p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.en.svg" height="52" alt="Download the host"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#clients-moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.en.svg" height="52" alt="Download a client"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#quick-start"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.en.svg" height="52" alt="Quick start"></a></p>
+<p align="center"><a href="#first-connection">Quick start</a> · <a href="#foundation-sunshine">Products</a> · <a href="#practical-tips">Tips</a> · <a href="#core-technologies">Technology</a> · <a href="#industry-applications-and-solutions">Use cases</a> · <a href="#business-inquiries">Business inquiries</a><br><a href="https://github.com/AlkaidLab"><b>阅读中文页面 →</b></a> · <a href="https://www.alkaidlab.com/">Website</a> · <a href="https://www.alkaidlab.cn/">Website (China)</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ community (Chinese)</a> · <a href="https://space.bilibili.com/3747591091129910">Bilibili</a></p>
+<h2>Why we work on streaming</h2>
 <p>Streaming your PC feels great at first. The more time you spend using it, though, the more you notice the little things that feel just a bit off.</p>
 <p>A little blur in the picture. A split second between pressing a button and seeing the response. A rumble that doesn’t quite feel right. Sometimes, it’s just a button that’s hard to reach.</p>
 <p>Those little things led us deep into audio and video codecs, networking, rendering, virtual device drivers, and interaction design.</p>
 <p><strong>Make using your PC remotely feel as natural as sitting in front of it.</strong></p>
-<h2>About AlkaidLab</h2>
-<table><tr>
-<td width="50%" valign="top"><p><b>AlkaidLab</b> is an open-source team based in China working on high-performance streaming and real-time interaction. Over three years of maintaining our projects, we’ve helped our community resolve <b>more than 5,000 issues</b>.</p><p>Use your Windows PC remotely from a phone, tablet, TV, or another computer to play games, create, or work.</p><p><a href="#foundation-sunshine"><b>Continue in English ↓</b></a></p></td>
-<td width="50%" valign="top"><p><b>AlkaidLab（瑶光流梦）</b>是一支专注于高性能远程串流与实时交互的中国开源团队。三年来，我们持续维护开源项目，累计协助社区用户解决了<b>超过 5,000 个问题</b>。</p><p>通过串流，你可以用手机、平板、电视或另一台电脑连接自己的 Windows 电脑，玩游戏、做设计、处理工作。</p><p><a href="https://github.com/AlkaidLab"><b>阅读中文页面 →</b></a></p></td>
-</tr></table>
-<p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.en.svg" height="52" alt="Download the host"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#clients-moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.en.svg" height="52" alt="Download a client"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md#quick-start"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.en.svg" height="52" alt="Quick start"></a></p>
-<p align="center"><a href="https://www.alkaidlab.com/">Website</a> · <a href="https://www.alkaidlab.cn/">Website (China)</a> · <a href="#core-technologies">Technology</a> · <a href="#industry-applications-and-solutions">Use cases</a> · <a href="#business-inquiries">Business inquiries</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ community (Chinese)</a> · <a href="https://space.bilibili.com/3747591091129910">Bilibili</a></p>
-<p align="center">Our projects have earned over <b>17,000</b> stars and reached over <b>1.4 million</b> downloads on GitHub.<br><sub>The download count covers only assets from releases still available on GitHub. It excludes Huawei AppGallery, CNB, and other distribution channels.</sub></p>
 <h2>Foundation Sunshine</h2>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-dark.en.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-light.en.webp" align="right" width="430" alt="Foundation Sunshine"></picture>
 <p><b>The host for your Windows PC</b><br><img src="https://img.shields.io/github/stars/AlkaidLab/foundation-sunshine?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/AlkaidLab/foundation-sunshine/total?label=downloads" alt="downloads"></p>
 <ul>
-<li><b>Full-format HDR.</b> Supports HDR10+, HDR Vivid, and Dolby Vision, and can turn SDR games into HDR.</li>
-<li><b>Native DualSense.</b> Adaptive triggers, haptics, motion, touchpad, and lighting all work.</li>
-<li><b>HDR virtual displays.</b> No monitor required. Turn off your physical screens while streaming and have them restored afterward.</li>
-<li><b>Two-way audio.</b> Up to 7.1.4 surround sound, with your microphone sent back to the PC.</li>
-<li><b>Adapts to your network.</b> Bitrate and error correction adjust automatically to reduce stutter and interruptions.</li>
+<li><b>Virtual displays and privacy. </b>Stream without a physical monitor. Match the virtual display to the client’s resolution and refresh rate, and turn off the host screen until the session ends.</li>
+<li><b>HDR and color. </b>Negotiate HDR10+, HDR Vivid, and Dolby Vision formats. Compatible RTX GPUs can also convert SDR games to HDR.</li>
+<li><b>Controller feedback. </b>Feel the resistance change as you draw a bow in a supported game. DualSense support includes adaptive triggers, haptics, motion, touchpad, and lighting.</li>
+<li><b>Two-way audio. </b>Stream up to 7.1.4 surround sound and send microphone audio back to the PC for voice chat or meetings.</li>
+<li><b>Network adaptation. </b>Adjust bitrate and error correction based on client feedback to reduce stutter as network conditions change.</li>
 </ul>
 <p><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest">Download</a> · <a href="https://github.com/AlkaidLab/foundation-sunshine/blob/master/docs/readme/README.en.md">Project page</a></p>
 <br clear="both">
@@ -27,11 +25,11 @@
 <img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/vplus-hero.en.webp" align="right" width="430" alt="Moonlight V+">
 <p><b>The client for Android phones, tablets, TVs, and Quest</b><br><img src="https://img.shields.io/github/stars/qiin2333/moonlight-vplus?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/badge/downloads-464k-4c1" alt="downloads"></p>
 <ul>
-<li><b>Crown on-screen controls.</b> Move, resize, and combine buttons, with radial menus, turbo fire, and motion aiming. Save a layout for each game.</li>
-<li><b>High refresh rate.</b> Supports 144Hz and 165Hz at up to 800 Mbps, with HDR calibrated for your device.</li>
-<li><b>Audio haptics.</b> Your phone and controller vibrate along with game sound or music.</li>
-<li><b>External display.</b> Connect your phone or tablet to a monitor to stream on a larger screen.</li>
-<li><b>In-stream menu.</b> Adjust bitrate and controls and run shortcuts without disconnecting.</li>
+<li><b>Remote access. </b>Pair locally and enable EasyTier on a compatible host. Connect from your PC list when away from home. Direct connections depend on both networks.</li>
+<li><b>Crown touch controls. </b>Position buttons under your thumbs, set up radial menus and turbo fire, and save layouts per game. Use the stick to turn and the gyroscope to fine-tune your aim.</li>
+<li><b>High refresh rates. </b>Connect an external display and calibrate HDR for your screen. Compatible devices offer 144 Hz and 165 Hz options and bitrate settings up to 800 Mbps.</li>
+<li><b>Audio haptics. </b>Feel engine rumble and drumbeats through your phone or controller, even in games without native rumble.</li>
+<li><b>In-stream menu. </b>Adjust bitrate, switch control layouts, and run host commands without disconnecting.</li>
 </ul>
 <p><a href="https://github.com/qiin2333/moonlight-vplus/releases/latest">Download</a> · <a href="https://github.com/qiin2333/moonlight-vplus/blob/HEAD/README_EN.md">Project page</a> · <a href="https://github.com/qiin2333/moonlight-vplus/blob/HEAD/docs/VPLUS_FEATURES_EN.md">Feature guide</a></p>
 <br clear="both">
@@ -54,22 +52,31 @@
 </tr>
 </table>
 <p><br>On iPhone, iPad, and Apple TV, we recommend our partner client <a href="https://github.com/The-Fried-Fish/VoidLink-previously-moonlight-zwm">VoidLink</a>. iPad can also stream over USB.</p>
+<p><sub>Some features require a compatible host and client. Video quality, frame rates, audio, and haptics depend on the hardware, network, and application.</sub></p>
+<h2>First connection</h2>
+<p>Install the host on your Windows PC and the client on the device you’ll use to connect. Put both devices on the same local network, select your PC in the client, follow the pairing prompts, and open Desktop. <a href="https://www.alkaidlab.com/docs/en/getting-started/">Follow the illustrated guide</a></p>
 <h2>Core technologies</h2>
-<p>We develop streaming hosts, cross-platform clients, and virtual device drivers. We measure how long it takes for input to reach the host and for the resulting frame to appear on screen.</p>
+<p>How long does it take for a button press to show up on screen? We measure input delivery, host processing, capture, encoding, network transit, decoding, and display to find where an extra frame of delay creeps in.</p>
 <table>
 <thead><tr><th align="left" width="28%">Area</th><th align="left">Engineering work</th></tr></thead>
 <tbody>
-<tr><td valign="top"><b>Audio and video codecs</b></td><td>Tune H.264, HEVC, and AV1 for different GPUs and mobile chips to balance quality, latency, and power use.</td></tr>
-<tr><td valign="top"><b>Rendering</b></td><td>Optimize frame pacing, upscaling, and high refresh rates with Direct3D, Vulkan, and Metal.</td></tr>
-<tr><td valign="top"><b>HDR and color</b></td><td>Work with HDR10+, HDR Vivid, HLG, and Dolby Vision, including dynamic metadata, tone mapping, and brightness calibration.</td></tr>
-<tr><td valign="top"><b>Virtual displays</b></td><td>Develop Windows display drivers and support GPU capture, multi-monitor layouts, and dynamic resolution.</td></tr>
-<tr><td valign="top"><b>Real-time transport</b></td><td>Analyze jitter and packet loss, then tune adaptive bitrate, forward error correction, and frame recovery.</td></tr>
-<tr><td valign="top"><b>Input and haptics</b></td><td>Handle mouse, keyboard, multitouch, pen pressure, and controller input, including gyro aiming and audio-driven haptics.</td></tr>
-<tr><td valign="top"><b>Real-time audio</b></td><td>Tune multichannel capture and playback, spatial audio, microphone forwarding, and device switching.</td></tr>
-<tr><td valign="top"><b>Peripherals and files</b></td><td>Connect local devices and remote desktops through USB forwarding, virtual input devices, mapped folders, and clipboard sync.</td></tr>
+<tr><td valign="top"><b>Audio and video codecs</b></td><td>Use FFmpeg and hardware codecs on GPUs and mobile chips to compare latency and power use at similar quality across H.264, HEVC, and AV1.</td></tr>
+<tr><td valign="top"><b>Rendering</b></td><td>Optimize GPU texture sharing, frame pacing, and display queues in Direct3D, Vulkan, and Metal.</td></tr>
+<tr><td valign="top"><b>HDR and color</b></td><td>Handle dynamic metadata, brightness calibration, and tone mapping for HDR10+, HDR Vivid, HLG, and Dolby Vision.</td></tr>
+<tr><td valign="top"><b>Image processing</b></td><td>Measure how upscaling, sharpening, frame generation, and SDR-to-HDR conversion affect detail and latency.</td></tr>
+<tr><td valign="top"><b>Networking</b></td><td>Diagnose direct P2P connections and NAT traversal. Tune bitrate and forward error correction in response to congestion and loss.</td></tr>
+<tr><td valign="top"><b>Virtual drivers</b></td><td>Build Windows virtual displays with IddCx, support dynamic resolution and multi-monitor layouts, and handle virtual input devices.</td></tr>
+<tr><td valign="top"><b>Input</b></td><td>Map multitouch, precision trackpads, and pen input across aspect ratios while preserving pressure and tilt.</td></tr>
+<tr><td valign="top"><b>Haptics</b></td><td>Relay DualSense trigger effects and haptics. Analyze bass and rhythm to vary the intensity and duration of vibrations.</td></tr>
+<tr><td valign="top"><b>Real-time audio</b></td><td>Tune multichannel capture, spatial audio, passthrough, microphone forwarding, and device switching.</td></tr>
+<tr><td valign="top"><b>USB devices</b></td><td>Use USB/IP to forward peripherals and manage discovery, authorization, connection, and release.</td></tr>
+<tr><td valign="top"><b>Desktop tools</b></td><td>Share clipboard content, transfer files, and map folders between the host and client.</td></tr>
+<tr><td valign="top"><b>Platform support</b></td><td>Adapt hardware decoding, display, and input to Windows, Linux, Android, HarmonyOS, and macOS.</td></tr>
 </tbody>
 </table>
+<p align="right"><a href="#about-alkaidlab">↑ Back to top</a></p>
 <h2>Industry applications and solutions</h2>
+<p>A designer can take a pen tablet to a client meeting and leave the workstation in the machine room. If the client wants a different material, the designer can edit the model remotely and show the result on the spot.</p>
 <table>
 <thead><tr><th align="left" width="28%">Use case</th><th align="left">How we can help</th></tr></thead>
 <tbody>
@@ -88,11 +95,59 @@
 <p>We’ve helped partners build and launch cloud PC services. We designed the streaming solution, selected the technology, deployed the system, refined the user experience, and helped plan the launch campaign.</p>
 <p>When a player says the picture looks sharp but the controls feel slow, we trace a button press all the way to the screen. We compare time spent encoding on the host, crossing network providers, decoding, and rendering. We then test again under varying network conditions to see how well the changes handle packet loss, jitter, and stutter.</p>
 <p>We’ve also optimized streaming for several TV brands and leading smartphone brands. Our work includes device-specific tuning for hardware decoding, HDR, high refresh rates, audio playback, touch, and controller input.</p>
+<p>We can help evaluate feasibility, build a prototype, adapt software to target hardware, tune performance, and support launch and ongoing maintenance.</p>
 <p><b>We welcome technical discussions, joint development, and business partnerships.</b> Tell us what you’re building, which devices you’re targeting, and what you’d like to improve.</p>
 <p><b>Contact</b>　<a href="mailto:alkaidlab@sky-hua.xyz">alkaidlab@sky-hua.xyz</a></p>
+<p align="right"><a href="#about-alkaidlab">↑ Back to top</a></p>
+<h2>Practical tips</h2>
+<table>
+<tr>
+<td width="50%" valign="top"><b>Games and controllers</b>
+<p>Drag games into order on the host. Android follows that order.</p>
+<p>Use the desktop control panel to show cover art and launch progress.</p>
+<p>Move the stick and release it in the Android controller test to check centering.</p>
+<p>Enable DSU on the host to send motion input to compatible emulators.</p>
+</td>
+<td width="50%" valign="top"><b>Displays and windows</b>
+<p>Extend the Windows desktop to a tablet using the Android secondary display channel.</p>
+<p>Switch displays with the host hotkey in supported capture modes.</p>
+<p>Select a window by title with WGC. Check the preview before sharing, as a missing window may expose the whole desktop.</p>
+<p>Use picture-in-picture on Android to watch the game while replying to messages.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Video and frame rate</b>
+<p>Save Android video presets for different networks.</p>
+<p>Try 10-bit SDR on compatible devices to reduce banding in gradients.</p>
+<p>Compare the lowest-latency and balanced frame pacing modes on Android while turning in a game.</p>
+<p>Try upscaling when streaming below the display’s native resolution.</p>
+</td>
+<td width="50%" valign="top"><b>Remote connections</b>
+<p>Pair locally with a PIN first. Compatible devices can also scan a QR code.</p>
+<p>Test over mobile data before leaving home to confirm remote access.</p>
+<p>After a short outage, the PC client retries if the host session is still available.</p>
+<p>Android can send Win+L on manual exit. This locks a shared desktop for everyone. It won’t lock on a dropped connection.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Audio and haptics</b>
+<p>Enable audio playback on the host in Android settings so others can listen too.</p>
+<p>Switch microphones in the Android streaming menu. Compatible devices can use a Bluetooth headset.</p>
+<p>Compare game and music vibration modes with an engine sound and a drumbeat.</p>
+<p>On Mac, try surround sound with spatial audio and head tracking in the PC client using compatible headphones.</p>
+</td>
+<td width="50%" valign="top"><b>Tools and diagnostics</b>
+<p>Use preparation and undo commands to start and stop tools with a game.</p>
+<p>Send app launch events to your home automation system via webhooks to dim the lights.</p>
+<p>Back up Android settings and control layouts before editing. Export host settings from the tray.</p>
+<p>If received FPS stays steady while rendered FPS drops in the Android overlay, check client decoding and rendering first.</p>
+</td>
+</tr>
+</table>
+<p align="right"><a href="#about-alkaidlab">↑ Back to top</a></p>
 <h2>The next star</h2>
 <p><b>Alkaid is shining. The next one is on its way.</b></p>
-<p>A new interface, native DualSense, and a new setup and feedback experience are the first step in a series of major updates. More to come.</p>
+<p>Is a button hard to reach? Does the sound lag in one game? Open an issue in the relevant project with your device model, software version, and steps to reproduce it. Your report could inspire the next improvement.</p>
 <h2>Core developers</h2>
 <table><tr><td align="center" width="120"><a href="https://github.com/qiin2333"><img src="https://github.com/qiin2333.png?size=120" width="64" alt=""><br>qiin2333</a></td><td align="center" width="120"><a href="https://github.com/Yundi339"><img src="https://github.com/Yundi339.png?size=120" width="64" alt=""><br>Yundi339</a></td><td align="center" width="120"><a href="https://github.com/skyhua0224"><img src="https://github.com/skyhua0224.png?size=120" width="64" alt=""><br>skyhua0224</a></td><td align="center" width="120"><a href="https://github.com/ShadowLemoon"><img src="https://github.com/ShadowLemoon.png?size=120" width="64" alt=""><br>ShadowLemoon</a></td></tr></table>
 <p>Thank you to every <a href="https://github.com/AlkaidLab/foundation-sunshine/graphs/contributors">contributor</a>. To get involved, visit the Issues page of each project.</p>

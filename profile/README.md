@@ -1,25 +1,23 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/banner-light.png" width="100%" alt="AlkaidLab：你的电脑，随处可用。Your PC, wherever you are."></picture></p>
+<h2>关于 AlkaidLab</h2>
+<p><b>AlkaidLab（瑶光流梦）</b>是一支来自中国的开源技术团队，专注于高性能音视频串流、实时网络传输、图形渲染与人机交互。我们开发串流服务端、跨平台客户端和虚拟设备驱动，让人们能用手边的手机、平板、电视或笔记本，远程使用自己的电脑。</p>
+<p align="center"><b>3 年</b> 持续研发与维护　·　协助解决 <b>5,000+</b> 个用户问题　·　<b>1.7 万+</b> GitHub Stars　·　<b>140 万+</b> 次 GitHub 下载<br><sub>下载量仅统计 GitHub Releases 中现存版本的附件下载次数，不含华为应用市场、CNB 等其他渠道。</sub></p>
+<p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.svg" height="52" alt="下载被控端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#控制端moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.svg" height="52" alt="下载控制端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#快速开始"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.svg" height="52" alt="快速开始"></a></p>
+<p align="center"><a href="#user-content-第一次连接">快速开始</a> · <a href="#user-content-foundation-sunshine">产品介绍</a> · <a href="#user-content-实用技巧">实用技巧</a> · <a href="#user-content-核心技术能力">核心技术</a> · <a href="#user-content-行业应用与解决方案">行业应用</a> · <a href="#user-content-商务合作">商务合作</a><br><a href="https://github.com/AlkaidLab/.github/blob/main/profile/README.en.md"><b>Read this page in English →</b></a> · <a href="https://www.alkaidlab.com/">官网</a> · <a href="https://www.alkaidlab.cn/">国内官网</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ 交流群</a> · <a href="https://space.bilibili.com/3747591091129910">B 站</a></p>
+<h2>我们为什么做串流</h2>
 <p>远程串流这件事，平时用着挺好，认真用起来，总觉得还差一点。</p>
 <p>差一点画质，差一点响应，差一点手感。有时候，甚至只是差一个顺手的按钮。</p>
 <p>为了这一个个「差一点」，我们钻研音视频编解码、网络传输、图形渲染、虚拟设备驱动与人机交互。</p>
 <p><strong>让远程使用一台电脑，和坐在它面前一样自然。</strong></p>
-<h2>关于 AlkaidLab</h2>
-<table><tr>
-<td width="50%" valign="top"><p><b>AlkaidLab（瑶光流梦）</b>是一支专注于高性能远程串流与实时交互的中国开源团队。三年来，我们持续维护开源项目，累计协助社区用户解决了<b>超过 5,000 个问题</b>。</p><p>通过串流，你可以用手机、平板、电视或另一台电脑连接自己的 Windows 电脑，玩游戏、做设计、处理工作。</p><p><a href="#user-content-foundation-sunshine"><b>继续阅读中文介绍 ↓</b></a></p></td>
-<td width="50%" valign="top"><p><b>AlkaidLab</b> is an open-source team based in China working on high-performance streaming and real-time interaction. Over three years of maintaining our projects, we’ve helped our community resolve <b>more than 5,000 issues</b>.</p><p>Use your Windows PC remotely from a phone, tablet, TV, or another computer to play games, create, or work.</p><p><a href="https://github.com/AlkaidLab/.github/blob/main/profile/README.en.md"><b>Read this page in English →</b></a></p></td>
-</tr></table>
-<p align="center"><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b1.svg" height="52" alt="下载被控端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#控制端moonlight"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b2.svg" height="52" alt="下载控制端"></a>&nbsp;&nbsp;<a href="https://github.com/AlkaidLab/foundation-sunshine#快速开始"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/b3.svg" height="52" alt="快速开始"></a></p>
-<p align="center"><a href="https://www.alkaidlab.com/">官网</a> · <a href="https://www.alkaidlab.cn/">国内官网</a> · <a href="#user-content-核心技术能力">技术能力</a> · <a href="#user-content-行业应用与解决方案">行业应用</a> · <a href="#user-content-商务合作">商务合作</a> · <a href="https://qm.qq.com/q/vIVhpjDMic">QQ 交流群</a> · <a href="https://space.bilibili.com/3747591091129910">B 站</a></p>
-<p align="center">各项目在 GitHub 上已获得超过 <b>1.7 万</b> 个 Star，累计下载超过 <b>140 万</b> 次。<br><sub>下载量仅统计 GitHub Releases 中现存版本的附件下载次数，不含华为应用市场、CNB 等其他渠道。</sub></p>
 <h2>Foundation Sunshine</h2>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-dark.webp"><img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/fs-hero-light.webp" align="right" width="430" alt="Foundation Sunshine"></picture>
 <p><b>适用于 Windows 电脑的被控端</b><br><img src="https://img.shields.io/github/stars/AlkaidLab/foundation-sunshine?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/github/downloads/AlkaidLab/foundation-sunshine/total?label=%E4%B8%8B%E8%BD%BD" alt="下载"></p>
 <ul>
-<li><b>全格式 HDR。</b>支持 HDR10+、HDR Vivid 和杜比视界，并可将 SDR 游戏转换为 HDR。</li>
-<li><b>原生 DualSense。</b>支持自适应扳机、触觉反馈、陀螺仪、触控板和灯光效果。</li>
-<li><b>HDR 虚拟显示器。</b>无需连接实体显示器。串流时可关闭实体屏幕，并在结束后自动恢复。</li>
-<li><b>双向音频。</b>支持最高 7.1.4 声道环绕声，并可将麦克风声音传回电脑。</li>
-<li><b>网络自适应。</b>根据网络状况自动调整码率和纠错，减少卡顿和中断。</li>
+<li><b>虚拟显示与隐私屏。</b>主机无需外接显示器。虚拟屏可匹配终端的分辨率和刷新率，串流时可让实体屏熄屏，结束后恢复。</li>
+<li><b>HDR 与色彩管理。</b>支持 HDR10+、HDR Vivid 和杜比视界的格式协商。配合兼容的 RTX 显卡，SDR 游戏也能以 HDR 显示。</li>
+<li><b>手柄与触觉反馈。</b>在兼容游戏中，拉弓时能感到 DualSense 扳机阻力的变化。还支持体感、触控板与灯光。</li>
+<li><b>双向音频。</b>最高支持 7.1.4 声道环绕声，也可将终端麦克风的声音传回电脑，方便游戏语音和远程会议。</li>
+<li><b>网络自适应。</b>根据客户端反馈调整码率与纠错强度，减少网络波动造成的卡顿。</li>
 </ul>
 <p><a href="https://github.com/AlkaidLab/foundation-sunshine/releases/latest">下载</a> · <a href="https://github.com/AlkaidLab/foundation-sunshine">项目主页</a></p>
 <br clear="both">
@@ -27,11 +25,11 @@
 <img src="https://raw.githubusercontent.com/AlkaidLab/.github/main/profile/assets/vplus-hero.webp" align="right" width="430" alt="Moonlight V+">
 <p><b>适用于 Android 手机、平板电脑、电视和 Quest 的控制端</b><br><img src="https://img.shields.io/github/stars/qiin2333/moonlight-vplus?style=flat&amp;label=Star" alt="Star"> <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-464k-4c1" alt="下载"></p>
 <ul>
-<li><b>王冠自定义按键。</b>自由移动、缩放和组合按键，支持轮盘、连发和体感瞄准，并可为不同游戏分别保存布局。</li>
-<li><b>高刷新率。</b>支持 144Hz 和 165Hz 刷新率，码率最高 800 Mbps，并根据设备自动校准 HDR。</li>
-<li><b>音频触感。</b>手机和手柄可随游戏声音或音乐振动。</li>
-<li><b>外接显示器。</b>将手机或平板电脑连接到显示器，在更大的屏幕上显示串流画面。</li>
-<li><b>串流菜单。</b>调整码率和按键、使用快捷指令，无需断开连接。</li>
+<li><b>异地直连。</b>在局域网内与兼容主机配对并开通 EasyTier 异地直连，出门后可从主机列表发起连接，直连效果取决于两端网络。</li>
+<li><b>王冠自定义按键。</b>按拇指位置调整按键，设置轮盘和连发，为每款游戏保存布局。用摇杆转向，再用陀螺仪微调准星。</li>
+<li><b>高刷新率与外接显示。</b>可连接大屏，按设备校准 HDR。兼容设备支持 144 Hz、165 Hz，串流码率上限可设至 800 Mbps。</li>
+<li><b>音频触觉反馈。</b>把引擎的轰鸣和鼓点转成手机或手柄的振动，让没有原生振动的游戏也能传递触感。</li>
+<li><b>串流菜单。</b>游戏中可以调整码率、切换按键布局和执行主机指令，无需断开连接。</li>
 </ul>
 <p><a href="https://github.com/qiin2333/moonlight-vplus/releases/latest">下载</a> · <a href="https://github.com/qiin2333/moonlight-vplus">项目主页</a> · <a href="https://github.com/qiin2333/moonlight-vplus/blob/HEAD/docs/VPLUS_FEATURES.md">特色功能指引</a></p>
 <br clear="both">
@@ -54,22 +52,31 @@
 </tr>
 </table>
 <p><br>在 iPhone、iPad 和 Apple TV 上，推荐使用合作客户端 <a href="https://github.com/The-Fried-Fish/VoidLink-previously-moonlight-zwm">VoidLink</a>。iPad 还支持通过 USB 连接进行串流。</p>
+<p><sub>部分功能需要配套的主机和客户端。画质、帧率、音频和触觉效果取决于设备、网络及应用支持。</sub></p>
+<h2>第一次连接</h2>
+<p>在 Windows 电脑上安装被控端，在手边的设备上安装对应的客户端。先让两台设备接入同一局域网，在客户端选择电脑，按提示完成配对后打开「桌面」。 <a href="https://www.alkaidlab.com/docs/getting-started/">查看图文教程</a></p>
 <h2>核心技术能力</h2>
-<p>我们研发串流服务端、跨平台客户端和虚拟设备驱动。我们既关注画面从主机传到屏幕要多久，也关注用户的操作能否及时、准确地传回主机。</p>
+<p>一次按键要多久才能在屏幕上看到结果？我们分别测量输入回传、主机处理、画面采集与编码、网络传输、终端解码和显示耗时，找出哪一步让玩家多等了一帧。</p>
 <table>
 <thead><tr><th align="left" width="28%">技术方向</th><th align="left" width="72%">研发与优化内容</th></tr></thead>
 <tbody>
-<tr><td valign="top"><b>音视频编解码</b></td><td>针对不同显卡和移动芯片调优 H.264、HEVC 和 AV1 编解码，平衡画质、延迟与功耗。</td></tr>
-<tr><td valign="top"><b>图形渲染与画质增强</b></td><td>利用 Direct3D、Vulkan 和 Metal 优化帧同步、超分辨率和高刷新率显示。</td></tr>
-<tr><td valign="top"><b>HDR 与色彩管理</b></td><td>适配 HDR10+、HDR Vivid、HLG 和杜比视界，处理动态元数据、色调映射与亮度校准。</td></tr>
-<tr><td valign="top"><b>虚拟显示与驱动</b></td><td>开发 Windows 虚拟显示驱动，支持 GPU 画面采集、多屏布局和动态分辨率。</td></tr>
-<tr><td valign="top"><b>实时网络传输</b></td><td>分析网络抖动与丢包，结合自适应码率、前向纠错和丢帧恢复改善流畅度。</td></tr>
-<tr><td valign="top"><b>输入与触觉反馈</b></td><td>处理键鼠、多点触控、笔压和手柄输入，支持体感瞄准、触觉反馈和音频转振动。</td></tr>
-<tr><td valign="top"><b>实时音频</b></td><td>优化多声道采集与播放、空间音频、麦克风回传和音频设备切换。</td></tr>
-<tr><td valign="top"><b>外设与桌面协同</b></td><td>通过 USB 转发、虚拟输入设备、文件夹映射和双向剪贴板连接两端的工作环境。</td></tr>
+<tr><td valign="top"><b>音视频编解码</b></td><td>通过 FFmpeg 及显卡、移动芯片的硬件编解码接口处理 H.264、HEVC、AV1，比较同等画质下的延迟与功耗。</td></tr>
+<tr><td valign="top"><b>图形渲染</b></td><td>在 Direct3D、Vulkan 和 Metal 上优化 GPU 纹理共享、帧同步与显示队列。</td></tr>
+<tr><td valign="top"><b>HDR 与色彩管理</b></td><td>适配 HDR10+、HDR Vivid、HLG 与杜比视界，处理动态元数据、亮度校准和色调映射。</td></tr>
+<tr><td valign="top"><b>图像增强</b></td><td>按设备能力调校超分辨率、锐化、插帧和 SDR 转 HDR，评估清晰度与额外延迟。</td></tr>
+<tr><td valign="top"><b>实时网络传输</b></td><td>分析 P2P 直连与 NAT 穿透问题，根据拥塞反馈调节码率和前向纠错比例，降低丢包影响。</td></tr>
+<tr><td valign="top"><b>虚拟设备驱动</b></td><td>基于 Windows IddCx 开发虚拟显示驱动，支持动态分辨率和多屏布局，适配虚拟键鼠与手柄。</td></tr>
+<tr><td valign="top"><b>输入与交互</b></td><td>在不同屏幕比例下映射多点触控、精确式触控板和手写笔输入，保留压感与倾斜信息。</td></tr>
+<tr><td valign="top"><b>触觉反馈</b></td><td>传递 DualSense 扳机和触觉效果，分析音频的低频能量和节拍，生成不同强度与持续时间的振动。</td></tr>
+<tr><td valign="top"><b>实时音频</b></td><td>优化多声道采集、空间音频、音频直通与麦克风回传，处理串流中的设备切换。</td></tr>
+<tr><td valign="top"><b>外设虚拟化</b></td><td>通过 USB/IP 将本地外设转发到远端主机，处理设备识别、授权、连接和释放。</td></tr>
+<tr><td valign="top"><b>桌面协同</b></td><td>支持双向剪贴板、文件传输和文件夹映射，让用户能在两台设备之间直接取用资料。</td></tr>
+<tr><td valign="top"><b>跨平台适配</b></td><td>针对 Windows、Linux、Android、HarmonyOS 和 macOS 的系统差异，适配硬件解码、显示和输入。</td></tr>
 </tbody>
 </table>
+<p align="right"><a href="#user-content-关于-alkaidlab">↑ 返回顶部</a></p>
 <h2>行业应用与解决方案</h2>
+<p>工作站留在机房，设计师带着数位板去现场。客户想换一种材质，设计师可以当场连回工作站修改模型，直接展示效果。</p>
 <table>
 <thead><tr><th align="left" width="28%">行业</th><th align="left">解决方案与合作价值</th></tr></thead>
 <tbody>
@@ -88,11 +95,59 @@
 <p>我们曾深度参与云电脑项目的研发与商业落地，为合作伙伴提供整套远程串流方案，涵盖技术选型、系统部署和产品体验优化。产品推向市场时，我们也参与了推广方案的制定。</p>
 <p>遇到“画面清楚，操作却慢半拍”这样的问题，我们会从按键输入一路查到画面显示，对照主机编码、跨运营商传输、终端解码和渲染各环节的耗时，找出瓶颈。针对弱网下的丢包、延迟波动和卡顿，我们会在不同网络条件下复测，验证优化效果。</p>
 <p>我们还针对多个电视品牌和主流手机品牌的不同机型，深度优化了硬件解码、HDR 显示、高刷新率、音频播放、触控与手柄输入。</p>
+<p>我们可以从技术预研和可行性验证开始，参与产品研发、设备适配与性能调优，一同推进产品上市和后续维护。</p>
 <p><b>欢迎技术交流、联合研发与商务合作。</b> 如果你在规划新产品，或正在解决一个具体问题，欢迎来信聊聊目标设备、使用场景和想要改善的体验。</p>
 <p><b>合作邮箱</b>　<a href="mailto:alkaidlab@sky-hua.xyz">alkaidlab@sky-hua.xyz</a></p>
+<p align="right"><a href="#user-content-关于-alkaidlab">↑ 返回顶部</a></p>
+<h2>实用技巧</h2>
+<table>
+<tr>
+<td width="50%" valign="top"><b>游戏与手柄</b>
+<p>在主机上拖动游戏封面调整顺序，Android 客户端会跟随排列。</p>
+<p>配合桌面控制面板，启动游戏时可查看海报和加载进度。</p>
+<p>在 Android 手柄测试页转动摇杆再松手，检查能否回到中心。</p>
+<p>在主机开启 DSU 服务，可向兼容的模拟器传递手柄体感数据。</p>
+</td>
+<td width="50%" valign="top"><b>屏幕与窗口</b>
+<p>在 Windows 选择扩展显示，用 Android 的副屏通道把平板当作第二块屏幕。</p>
+<p>在支持切屏的捕获模式下，用主机快捷键切换显示器。</p>
+<p>用 WGC 按标题采集窗口。找不到窗口时可能显示整个桌面，分享前请检查预览。</p>
+<p>Android 开启画中画，回复消息时仍能看到游戏画面。</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>画质与帧率</b>
+<p>在 Android 上为不同网络保存多套画质预设。</p>
+<p>遇到天空渐变色带，可在两端支持时试用 10 位 SDR。</p>
+<p>在 Android 帧节奏设置中，比较「优先最低延迟」与「平衡」下的转向手感。</p>
+<p>串流分辨率低于屏幕时，可在兼容设备上试用超分辨率。</p>
+</td>
+<td width="50%" valign="top"><b>异地连接</b>
+<p>第一次先在同一局域网用 PIN 配对，兼容设备也可扫码。</p>
+<p>出门前用移动网络试连，确认远程授权已生效。</p>
+<p>短暂断网后，电脑版会尝试重连。能否恢复取决于主机会话状态。</p>
+<p>Android 可在主动退出前发送 Win+L 锁定主机。共用桌面时会影响其他人，意外掉线不会触发。</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>声音与触感</b>
+<p>在 Android 开启「同时在主机播放声音」，让电脑旁的人也能听到游戏。</p>
+<p>在 Android 串流菜单中切换麦克风，设备支持时可使用蓝牙耳机通话。</p>
+<p>试试「游戏」和「音乐」振动模式，比较引擎声和鼓点的触感。</p>
+<p>Mac 上使用电脑版和兼容耳机，开启环绕声、空间音频与头部追踪体验方位变化。</p>
+</td>
+<td width="50%" valign="top"><b>自动化与诊断</b>
+<p>为应用配置准备与撤销命令，随游戏启动和关闭辅助工具。</p>
+<p>用 Webhook 将应用启动事件发给家庭自动化系统，联动客厅灯光。</p>
+<p>调整前先备份 Android 设置和按键布局，主机配置也可从托盘导出。</p>
+<p>打开 Android 性能浮层。接收帧率稳定而渲染帧率下降时，先检查终端解码和渲染。</p>
+</td>
+</tr>
+</table>
+<p align="right"><a href="#user-content-关于-alkaidlab">↑ 返回顶部</a></p>
 <h2>下一颗星</h2>
 <p><b>瑶光已亮。下一颗，正在路上。</b></p>
-<p>全新界面、原生 DualSense，以及全新的安装与反馈体验，是基地串流一系列重大更新的第一步。接下来还会有更多，敬请期待。</p>
+<p>有个按键总够不着，或某款游戏的声音慢了一拍？欢迎在对应项目的 Issues 里告诉我们设备型号、软件版本和复现步骤。下一处改进，也许就从你的一条留言开始。</p>
 <h2>核心开发</h2>
 <table><tr><td align="center" width="120"><a href="https://github.com/qiin2333"><img src="https://github.com/qiin2333.png?size=120" width="64" alt=""><br>qiin2333</a></td><td align="center" width="120"><a href="https://github.com/Yundi339"><img src="https://github.com/Yundi339.png?size=120" width="64" alt=""><br>Yundi339</a></td><td align="center" width="120"><a href="https://github.com/skyhua0224"><img src="https://github.com/skyhua0224.png?size=120" width="64" alt=""><br>skyhua0224</a></td><td align="center" width="120"><a href="https://github.com/ShadowLemoon"><img src="https://github.com/ShadowLemoon.png?size=120" width="64" alt=""><br>ShadowLemoon</a></td></tr></table>
 <p>感谢每一位<a href="https://github.com/AlkaidLab/foundation-sunshine/graphs/contributors">贡献者</a>。如需参与开发，请前往各项目的 Issues。</p>
